@@ -1,0 +1,114 @@
+/* Container styling */
+.digit-demo-container {
+    background: linear-gradient(135deg, #6dd5fa, #2980b9);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    max-width: 900px;
+    color: #fff;
+}
+
+/* Header */
+.digit-demo-container h3 {
+    font-size: 22px;
+    font-weight: 700;
+    background-color: rgba(0,0,0,0.7);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Flex layout for canvas and result */
+.flex-two {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Flex children */
+.flex-two div {
+    flex: 1 1 300px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Canvas box */
+.canvas-box-wrapper {
+    display: block;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Canvas area */
+#canvas_box {
+    width: 280px;
+    height: 280px;
+    background-color: #f0f0f0;
+    border: 2px dashed #aaa;
+    border-radius: 10px;
+    margin: 0 auto 15px;
+    cursor: crosshair;
+}
+
+/* Buttons */
+.btn {
+    width: 140px;
+    padding: 10px 0;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #f39c12 !important;
+    color: #fff !important;
+    transform: translateY(-2px);
+}
+
+/* Chart box */
+#chart_box {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin: 0 auto;
+}
+
+/* Prediction text */
+.prediction-text {
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 10px;
+}
+
+/* Coding style (optional) */
+.coding {
+    background-color: #f7f7f7;
+    font-size: 13px;
+    font-family: monospace;
+    line-height: 22px;
+    border-radius: 5px;
+    padding: 5px 8px;
+    color: #d2372a;
+    border: 1px solid #fad1d1;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 767px) {
+    #chart_box {
+        padding: 10px;
+    }
+    .flex-two {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .btn {
+        width: 100%;
+    }
+}
